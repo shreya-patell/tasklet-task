@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Backend runtime data
+backend/data.db
+backend/data.db-shm
+backend/data.db-wal
+backend/*.db
+
+# Env files
+.env
+*.env.local
+
+# Build output
+frontend/dist/
+
+# Test coverage
+coverage/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
